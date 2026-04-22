@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: system-ui, */
+    font-family: 'Poppins'
+}
+
+html,
+#root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body {
+    transition: 0.3s ease;
+    overflow-x: hidden;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+/* DARK FUTURISTIC THEME */
+.dark {
+    background: radial-gradient(circle at top, #0b0f1a, #020617);
+    color: #e5e7eb;
+    min-height: 100vh;
+}
+
+/* LIGHT FUTURISTIC THEME */
+.light {
+    background: radial-gradient(circle at top, #ffffff, #e2e8f0);
+    color: #0f172a;
+}
+
+/* GLASS EFFECT BASE */
+.glass {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+
+/* NEON TEXT */
+.neon {
+    color: #a78bfa;
+    text-shadow: 0 0 10px rgba(167, 139, 250, 0.5);
+}
+
+/* Themes */
+.dark {
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: white;
+}
+
+.light {
+    background: radial-gradient(circle at top, #ffffff, #e2e8f0);
+    color: #0f172a;
+}
+
+h1,
+h2,
+h3 {
+    letter-spacing: -0.5px;
+}
+
+p {
+    line-height: 1.7;
+    opacity: 0.85;
+}
+
+
+/* GLOBAL RESPONSIVE TEXT */
+h1 {
+    font-size: clamp(28px, 5vw, 48px);
+}
+
+p {
+    font-size: clamp(14px, 2.5vw, 18px);
+}
+
+/* MOBILE RULES */
+@media (max-width: 768px) {
+    nav div {
+        display: none;
+    }
+
+    nav button {
+        display: block;
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(20px, -30px);
+    }
+
+    100% {
+        transform: translate(0, 0);
+    }
+}
